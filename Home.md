@@ -17,7 +17,6 @@ This is where you'll find **examples** to learn faster and to solve the exercise
 1. [Design](https://github.com/ieeeupsb/workshop-vb/wiki/Design) - VB interface for UI
 1. [Classes](https://github.com/ieeeupsb/workshop-vb/wiki/Classes) - Object Oriented Perspective, Inheritance, ...
 
-
 # Exercises
 See [this section](https://github.com/ieeeupsb/workshop-vb/wiki/exercises) to find the exercises we have created for you to learn good and strong 💪 Visual Basic!
 
