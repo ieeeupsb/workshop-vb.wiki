@@ -5,6 +5,7 @@
  * [Presentation](#)
 
 # Playgrounds
+1. [Variables](https://github.com/ieeeupsb/workshop-vb/wiki/Variables)
 
 
 # Exercises
