@@ -7,6 +7,8 @@
 
 Start by downloading [the repository](https://github.com/ieeeupsb/workshop-vb/archive/master.zip) or ,if you **just** want the presentation, download it [here](#).
 
+### The [History](https://en.wikipedia.org/wiki/Visual_Basic) of Visual Basic
+
 # Playgrounds
 This is where you'll find **examples** to learn faster and to solve the exercises, they are a reference for the Visual Basic language. The available playgrounds are:
 
