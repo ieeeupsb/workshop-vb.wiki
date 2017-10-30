@@ -12,7 +12,7 @@
    1. [Math](https://github.com/ieeeupsb/workshop-vb/wiki/Functions#math-functions)
    1. [String](https://github.com/ieeeupsb/workshop-vb/wiki/Functions#string-functions)
 1. [I/O](https://github.com/ieeeupsb/workshop-vb/wiki/I-O)
-1. [Design](https://github.com/ieeeupsb/workshop-vb/wiki/Design)
+1. [Forms](https://github.com/ieeeupsb/workshop-vb/wiki/Forms)
 1. [Classes](https://github.com/ieeeupsb/workshop-vb/wiki/Classes)
 
 # Exercises
