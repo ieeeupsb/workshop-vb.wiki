@@ -17,6 +17,13 @@ The project has **5** phases. Each one designed to put your skills to the test.
 <p align="center"><img src="https://github.com/ieeeupsb/workshop-vb/raw/master/images/new_form.png" ></p>
 <p align="center"><img src="https://github.com/ieeeupsb/workshop-vb/raw/master/images/forms_structure.png" ></p>
 
+ 4. Update the project settings so it only ends when all the forms are closed.
+
+<p align="center"><img src="https://github.com/ieeeupsb/workshop-vb/raw/master/images/project_settings.png" ></p>
+
+ 5. Make your `Form_Home.vb` llok something like this (using the visual editor):
+
+<p align="center"><img src="https://github.com/ieeeupsb/workshop-vb/raw/master/images/form_home.png" ></p>
 
 # Next
 We are going to build each of the forms in a different way:
