@@ -1,5 +1,5 @@
 # Functions
- * They can return data (of what type is specified at the end)
+ * They must return data (of what type is specified at the end)
  * They can receive data
     * `ByVal` - means that a copy of the provided value will be sent to the function. 
     * `ByRef` - means that a reference to the original value will be sent to the function. It's like the original value is being directly used within the function. Operations like `=` will affect the original value and be immediately visible in the calling function.
@@ -15,6 +15,15 @@ To call it, you can do:
 Dim testLength, testHypotenuse As Single
 testHypotenuse = hypotenuse(testLength, 10.7)
 ```
+
+# Sub
+Subs are essentially functions that do not require returned values:
+```vb
+Public Sub show(Byval m As String)
+    Msgbox("Here is your message: " & vbCrLf & m)
+End Sub
+```
+
 
 ## Variable Length arguments
 
