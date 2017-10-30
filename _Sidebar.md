@@ -15,7 +15,12 @@
 1. [Forms](https://github.com/ieeeupsb/workshop-vb/wiki/Forms)
 1. [Classes](https://github.com/ieeeupsb/workshop-vb/wiki/Classes)
 
-# Exercises
+# Project
+ * [Phase 1](https://github.com/ieeeupsb/workshop-vb/wiki/project)
+ * [Phase 2](https://github.com/ieeeupsb/workshop-vb/wiki/Form-Components)
+ * [Phase 3](https://github.com/ieeeupsb/workshop-vb/wiki/Form-IO)
+ * [Phase 4](https://github.com/ieeeupsb/workshop-vb/wiki/Form-Web)
+ * [Phase 5](https://github.com/ieeeupsb/workshop-vb/wiki/Form-Class)
 
 # Brought to you by:
 
