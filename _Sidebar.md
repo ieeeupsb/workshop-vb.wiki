@@ -2,11 +2,12 @@
 # Intro
  * [Home](https://github.com/ieeeupsb/workshop-vb/wiki)
  * [Repository](https://github.com/ieeeupsb/workshop-vb)
- * [Presentation](#)
 
 # Playgrounds
 1. [Variables](https://github.com/ieeeupsb/workshop-vb/wiki/Variables)
 1. [Control Flow](https://github.com/ieeeupsb/workshop-vb/wiki/Control-Flow)
+   1. [Decision](https://github.com/ieeeupsb/workshop-vb/wiki/Control-Flow#decision-structures)
+   1. [Loop](https://github.com/ieeeupsb/workshop-vb/wiki/Control-Flow#loop-structures)
 1. [Functions](https://github.com/ieeeupsb/workshop-vb/wiki/Functions)
 1. [I/O](https://github.com/ieeeupsb/workshop-vb/wiki/I-O)
 1. [Design](https://github.com/ieeeupsb/workshop-vb/wiki/Design)
