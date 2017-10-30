@@ -73,6 +73,9 @@ FileClose(1)
 
 ### Reading from a file:
 ```vb
+' Read entire contents of file1.txt into a String.
+Dim contents = System.IO.File.ReadAllText("file1.txt")
+
 ' Read entire contents of file1.txt into an array.
 Dim file1 As String() = System.IO.File.ReadAllLines("file1.txt")
 
