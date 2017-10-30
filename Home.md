@@ -11,6 +11,7 @@ Start by downloading [the repository](https://github.com/ieeeupsb/workshop-vb/ar
 This is where you'll find **examples** to learn faster and to solve the exercises, they are a reference for the Visual Basic language. The available playgrounds are:
 
 1. [Variables](https://github.com/ieeeupsb/workshop-vb/wiki/Variables) - declare and use basic types
+1. [Control Flow](https://github.com/ieeeupsb/workshop-vb/wiki/Control-Flow) - `If`, `For`, `While`
 
 
 # Exercises
