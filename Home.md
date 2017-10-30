@@ -10,6 +10,9 @@ Start by downloading [the repository](https://github.com/ieeeupsb/workshop-vb/ar
 # Playgrounds
 This is where you'll find **examples** to learn faster and to solve the exercises, they are a reference for the Visual Basic language. The available playgrounds are:
 
+1. [Variables](https://github.com/ieeeupsb/workshop-vb/wiki/Variables) - declare and use basic types
+
+
 # Exercises
 See [this section](https://github.com/ieeeupsb/workshop-vb/wiki/exercises) to find the exercises we have created for you to learn good and strong 💪 Visual Basic!
 
