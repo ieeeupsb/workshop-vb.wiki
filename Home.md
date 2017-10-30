@@ -47,7 +47,7 @@ A useful starting command is:
 Private Sub Worksheet_SelectionChange(ByVal Target As Range)
     'cell in Line 1, Column 2 is clicked
     If Not Intersect(Cells(1, 2), Target) Is Nothing Then 
-		MsgBox("Hello World!")
+	MsgBox("Hello World!")
     End If
 End Sub
 ```
