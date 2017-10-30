@@ -21,7 +21,7 @@ The project has **5** phases. Each one designed to put your skills to the test.
 
 <p align="center"><img src="https://github.com/ieeeupsb/workshop-vb/raw/master/images/project_settings.png" ></p>
 
- 5. Make your `Form_Home.vb` llok something like this (using the visual editor):
+ 5. Make your `Form_Home.vb` llok something like this (using the visual editor) (1 label and 4 buttons):
 
 <p align="center"><img src="https://github.com/ieeeupsb/workshop-vb/raw/master/images/form_home.png" ></p>
 
