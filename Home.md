@@ -20,7 +20,7 @@ This is where you'll find **examples** to learn faster and to solve the exercise
 # Project
 See [this section](https://github.com/ieeeupsb/workshop-vb/wiki/project) to find the exercise that will put your VB skills to the test!
 
-We advise you to use your computer with **Visual Studio**, if you are accustomed to [VBA](https://www.tutorialspoint.com/vba/vba_overview.htm) on excel you can use it too, but [online tutorialspoint](https://www.tutorialspoint.com/compile_vb.net_online.php) is also an option!
+We advise you to use your computer with **Visual Studio**, if you are accustomed to [VBA](https://www.tutorialspoint.com/vba/vba_overview.htm) on excel you can use it too, but [online testing](https://www.tutorialspoint.com/compile_vb.net_online.php) is also an option!
 
 # Useful links
  * [Download Visual Studio](https://www.visualstudio.com/)
