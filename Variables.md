@@ -3,7 +3,14 @@ Variables are the core of every programming language. VB variables are declared 
 ```vb
 Dim variableName As variableType
 ```
-Variables cannot be redeclared, so don't `Dim` the same variable twice
+Variables cannot be re-declared, so don't `Dim` the same variable twice. 
+
+You can declare more than one variable of the same type simultaneously:
+```vb.net
+Dim var1, var2 = 20, var3 As Integer
+```
+
+
 ## Variable types [docs](https://docs.microsoft.com/en-us/dotnet/visual-basic/language-reference/data-types/data-type-summary)
 Here are some of the most common VB variables:
  * **Boolean** - `True` or `False`;
@@ -30,7 +37,7 @@ Dim theLetterA As Char = "A"C
 
 
 'Integer
-Dim year As Integer
+Dim year As Integer 'Default is 0
 year = 2020
 
 
@@ -50,7 +57,7 @@ Dim bigDec1 As Decimal = 9223372036854775807   ' No overflow.
 Dim bigDec2 As Decimal = 9223372036854775808   ' Overflow.  
 Dim bigDec3 As Decimal = 9223372036854775808D  ' No overflow.  
 
-
+'String
 Dim myName As String = "John Doe"
 myName = myName & "da Silva" 'John Doe da Silva
 
