@@ -51,4 +51,8 @@ Private Sub Worksheet_SelectionChange(ByVal Target As Range)
     End If
 End Sub
 ```
+
 ### Check the childish implementation of a [Maze](https://github.com/ieeeupsb/workshop-vb/blob/master/maze_2014_msramalho.xlsm) in VBA!
+
+# More Hardcore Exercises
+Check out [this  exams :file_folder:](https://github.com/ieeeupsb/workshop-vb/tree/master/exams)
