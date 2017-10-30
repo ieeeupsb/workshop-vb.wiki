@@ -25,6 +25,14 @@ The project has **5** phases. Each one designed to put your skills to the test.
 
 <p align="center"><img src="https://github.com/ieeeupsb/workshop-vb/raw/master/images/form_home.png" ></p>
 
+# Tips
+Useful form settings are:
+ * StartPosition
+ * ShowIcon
+ * Text
+ * Name
+ * Window State
+
 # Next
 We are going to build each of the forms in a different way:
  * Form_Components - [Phase 2](https://github.com/ieeeupsb/workshop-vb/wiki/Form-Components)
