@@ -9,6 +9,8 @@
    1. [Decision](https://github.com/ieeeupsb/workshop-vb/wiki/Control-Flow#decision-structures)
    1. [Loop](https://github.com/ieeeupsb/workshop-vb/wiki/Control-Flow#loop-structures)
 1. [Functions](https://github.com/ieeeupsb/workshop-vb/wiki/Functions)
+   1. [Math](https://github.com/ieeeupsb/workshop-vb/wiki/Functions#math-functions)
+   1. [String](https://github.com/ieeeupsb/workshop-vb/wiki/Functions#string-functions)
 1. [I/O](https://github.com/ieeeupsb/workshop-vb/wiki/I-O)
 1. [Design](https://github.com/ieeeupsb/workshop-vb/wiki/Design)
 1. [Classes](https://github.com/ieeeupsb/workshop-vb/wiki/Classes)
