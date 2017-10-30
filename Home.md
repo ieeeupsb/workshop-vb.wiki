@@ -34,3 +34,21 @@ To Download Visual Studio with the University of Porto license, go to [this page
 This will take you to **Microsoft Imagine X** website. From there choose the Microsoft Products that you want (Visual Studio Community 2017 **OR** Visual Studio Enterprise 2017).
 
 Add to cart -> Download -> Install -> Insert Verification Key -> Use Visual Studio 2017!
+
+---
+
+# VBA - Visual Basic for Aplications
+The same pattern that we are using in this workshop can be used in Microsoft Excel (and other products that support VBA).
+
+In Excel, press `F11` to access the developer tools. The file should be saved as a _Macros Enabled Document_.
+
+A useful starting command is: 
+```vb
+Private Sub Worksheet_SelectionChange(ByVal Target As Range)
+    'cell in Line 1, Column 2 is clicked
+    If Not Intersect(Cells(1, 2), Target) Is Nothing Then 
+		MsgBox("Hello World!")
+    End If
+End Sub
+```
+### Check the childish implementation of a [Maze](https://github.com/ieeeupsb/workshop-vb/blob/master/maze_2014_msramalho.xlsm) in VBA!
