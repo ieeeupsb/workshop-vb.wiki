@@ -16,7 +16,7 @@ Dim testLength, testHypotenuse As Single
 testHypotenuse = hypotenuse(testLength, 10.7)
 ```
 
-# Sub
+# Subs
 Subs are essentially functions that do not require returned values:
 ```vb
 Public Sub show(Byval m As String)
