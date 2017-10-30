@@ -6,7 +6,11 @@
 
 # Playgrounds
 1. [Variables](https://github.com/ieeeupsb/workshop-vb/wiki/Variables)
-
+1. [Control Flow](https://github.com/ieeeupsb/workshop-vb/wiki/Control-Flow)
+1. [Functions](https://github.com/ieeeupsb/workshop-vb/wiki/Functions)
+1. [I/O](https://github.com/ieeeupsb/workshop-vb/wiki/I-O)
+1. [Design](https://github.com/ieeeupsb/workshop-vb/wiki/Design)
+1. [Classes](https://github.com/ieeeupsb/workshop-vb/wiki/Classes)
 
 # Exercises
 
