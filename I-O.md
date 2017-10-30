@@ -69,6 +69,9 @@ FileClose(1)
 FileOpen(1, "myFile.txt", OpenMode.Output)
     Write(1, "New contents of file")
 FileClose(1)
+
+' Or simply: (False means not appending but overiding)
+My.Computer.FileSystem.WriteAllText("file.txt", "content", False)
 ```
 
 ### Reading from a file:
