@@ -28,3 +28,9 @@ We advise you to use your computer with **Visual Studio**, if you are accustomed
  * [Download Visual Studio](https://www.visualstudio.com/)
  * [Visual Basic Documentation](https://docs.microsoft.com/en-us/dotnet/visual-basic/language-reference/)
  * [Visual Studio Documentation](https://docs.microsoft.com/en-us/visualstudio/ide/visual-studio-ide)
+
+To Download Visual Studio with the University of Porto license, go to [this page](https://sigarra.up.pt/up/en/web_base.gera_pagina?p_pagina=p%C3%A1gina%20est%C3%A1tica%20gen%C3%A9rica%201785) and, after you are **authenticated**, click on the right side link that says [MSDNAA Software Centre](https://sigarra.up.pt/up/en/msdnup.elms_iuv).
+
+This will take you to **Microsoft Imagine X** website. From there choose the Microsoft Products that you want (Visual Studio Community 2017 **OR** Visual Studio Enterprise 2017).
+
+Add to cart -> Download -> Install -> Insert Verification Key -> Use Visual Studio 2017!
